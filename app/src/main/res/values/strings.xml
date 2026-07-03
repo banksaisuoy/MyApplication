@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">CryptoFolio</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="your_assets">Your Assets</string>
+    <string name="asset_icon_desc">Asset Icon</string>
+    <string name="change_positive">+%1$s%%</string>
+    <string name="change_negative">%1$s%%</string>
 </resources>
