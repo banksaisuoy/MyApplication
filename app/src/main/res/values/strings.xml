@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="welcome_title">Dashboard Showcase</string>
+    <string name="item_title_analytics">Analytics</string>
+    <string name="item_desc_analytics">View your user analytics and metrics</string>
+    <string name="item_title_settings">Settings</string>
+    <string name="item_desc_settings">Manage your application preferences</string>
 </resources>
