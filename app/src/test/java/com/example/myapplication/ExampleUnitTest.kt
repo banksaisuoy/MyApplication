@@ -1,17 +1,30 @@
 package com.example.myapplication
 
+import android.widget.Button
+import android.widget.TextView
+import androidx.test.core.app.ActivityScenario
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.assertEquals
 import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.annotation.Config
 
-import org.junit.Assert.*
-
-/**
- * Example local unit test, which will execute on the development machine (host).
- *
- * See [testing documentation](http://d.android.com/tools/testing).
- */
+@RunWith(AndroidJUnit4::class)
+@Config(sdk = [32])
 class ExampleUnitTest {
     @Test
-    fun addition_isCorrect() {
-        assertEquals(4, 2 + 2)
+    fun mainActivity_buttonClick_updatesText() {
+        ActivityScenario.launch(MainActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                val textView = activity.findViewById<TextView>(R.id.textView)
+                val button = activity.findViewById<Button>(R.id.button)
+
+                assertEquals("Hello, Bulletproof World!", textView.text.toString())
+
+                button.performClick()
+
+                assertEquals("Button Clicked!", textView.text.toString())
+            }
+        }
     }
 }
